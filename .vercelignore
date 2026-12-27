@@ -1,0 +1,14 @@
+node_modules
+api
+client
+tests
+database-backup
+.postman
+postman
+Hospital Appointment Management System
+*.postman_collection.json
+*.postman_environment.json
+*.yaml
+.env
+.env.*
+.git
